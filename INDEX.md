@@ -2,9 +2,6 @@
 
 The FreeDOS Floppy Installer (FDI-x86) source files for floppy diskettes.
 
-# FDI-x86
-FreeDOS Installer for computers with or without CD-ROM or USB support.
-
 # FDI-X86.LSM
 
 <table>
