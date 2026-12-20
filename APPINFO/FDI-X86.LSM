@@ -1,0 +1,16 @@
+Begin3
+Title:          FDI Floppy Sources
+Version:        1.4.1
+Entered-date:   2026-12-20
+Modified-date:  2026-12-20.0
+Description:    The FreeDOS Floppy Installer (FDI-x86) sources.
+Summary:        The FreeDOS Floppy Installer (FDI-x86) source files for floppy diskettes.
+Keywords:       dos batch
+Author:         Jerome Shidel <jerome _AT_ shidel.net>
+Maintained-by:  Jerome Shidel <jerome _AT_ shidel.net>
+Primary-site:   https://github.com/shidel/FDI-x86
+Alternate-site:
+Defunct Original-site:  http://up.lod.bz/FDI/
+Platforms:      DOS
+Copying-policy: GNU General Public License, Version 1 or later
+end
